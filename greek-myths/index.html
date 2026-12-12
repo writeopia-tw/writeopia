@@ -169,6 +169,8 @@ dialog::backdrop{background:rgb(22 18 15/.55)}
 .dlg-p{margin:0 0 8px}
 .secs{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}.secs dt{font-weight:700;font-size:15px}.secs dd{margin:0;font-size:15px}
 @media(max-width:600px){.secs{grid-template-columns:1fr;gap:0}.secs dd{margin:0 0 8px}}
+.wrs dt small{font:400 13px/1 sans-serif;color:var(--soft);margin-left:6px}.wrs dt.hit,.wrs dt.hit+dd{background:color-mix(in srgb,var(--clay) 18%,transparent);border-radius:6px}
+.wr{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--clay) 70%,transparent);text-underline-offset:4px;text-decoration-thickness:2px}.wr:hover,.wr:focus-visible{color:var(--clayd)}
 .dlg-note{font-size:14px;color:var(--soft);margin:14px 0 0}
 dialog{max-height:calc(100dvh - 32px)}
 .dlg-b ul{margin:0;padding-left:1.2em}.dlg-b li{margin:0 0 10px}
@@ -302,6 +304,27 @@ button.st-n{cursor:pointer}button.st-n:hover{background:var(--clayd);color:#fff}
       <dt>X · The Muses, the Fates, the Graces and the Seasons</dt><dd>成群出現的女神：繆斯、命運女神、美惠女神、時序女神</dd>
       <dt>XI · Gods of feelings and ideas</dt><dd>代表一種感受或概念的神，例如幸運、希望、真理</dd>
       <dt>XII · Healing gods and heroes who became gods</dt><dd>醫療之神，以及故事最後變成神的凡人</dd>
+    </dl>
+    <h3 id="writers">誰寫下了這些故事？</h3>
+    <p class="dlg-p">故事裡提到的這些人<b>不是神話角色</b>，而是後來把神話寫下來、或在作品裡重新講述的古代作家。同一個神話，不同作家的版本常常不一樣。在故事裡點他們的名字，就會跳到這裡。依年代排列：</p>
+    <dl class="secs wrs">
+      <dt id="w-homer">Homer 荷馬 <small>約前 8 世紀</small></dt><dd>史詩《伊里亞德》（特洛伊戰爭）和《奧德賽》（奧德修斯返鄉）的作者。後人也把一批讚美眾神的詩歸在他名下，叫《荷馬讚美詩》。</dd>
+      <dt id="w-hesiod">Hesiod 赫西俄德 <small>約前 700 年</small></dt><dd>《神譜》寫世界和眾神的起源，是最早、最完整的眾神家譜；《工作與時日》裡有潘朵拉和人類五個時代的故事。</dd>
+      <dt id="w-stesichorus">Stesichorus 斯特西科羅斯 <small>約前 600 年</small></dt><dd>抒情詩人，說跟帕里斯去特洛伊的海倫只是個幻影。</dd>
+      <dt id="w-pindar">Pindar 品達 <small>前 5 世紀</small></dt><dd>為運動會優勝者寫頌歌的詩人，歌裡常講英雄和眾神的故事。</dd>
+      <dt id="w-aeschylus">Aeschylus 埃斯庫羅斯 <small>前 5 世紀</small></dt><dd>雅典悲劇作家。《被縛的普羅米修斯》（Prometheus Bound）傳統上認為是他寫的。</dd>
+      <dt id="w-herodotus">Herodotus 希羅多德 <small>前 5 世紀</small></dt><dd>被稱為「歷史之父」，記錄希臘和波斯的戰爭，也記下各地流傳的傳說。</dd>
+      <dt id="w-euripides">Euripides 歐里庇得斯 <small>前 5 世紀</small></dt><dd>雅典悲劇作家，常用新的角度改寫大家熟悉的神話。</dd>
+      <dt id="w-aristophanes">Aristophanes 阿里斯托芬 <small>前 5–4 世紀</small></dt><dd>雅典喜劇作家，用好笑的劇情諷刺社會，劇中也會出現神。</dd>
+      <dt id="w-plato">Plato 柏拉圖 <small>前 4 世紀</small></dt><dd>哲學家。他常自己編神話故事，用來說明道理，例如厄爾的故事。</dd>
+      <dt id="w-apollonius">Apollonius 阿波羅尼俄斯 <small>前 3 世紀</small></dt><dd>史詩《阿爾戈英雄紀》的作者，講傑森和阿爾戈號尋找金羊毛。</dd>
+      <dt id="w-theocritus">Theocritus 忒奧克里托斯 <small>前 3 世紀</small></dt><dd>寫牧羊人和鄉村生活的詩人，也寫過英雄的小故事。</dd>
+      <dt id="w-virgil">Virgil 維吉爾 <small>前 1 世紀，羅馬</small></dt><dd>羅馬詩人，史詩《埃涅阿斯紀》寫特洛伊英雄埃涅阿斯逃到義大利；《農事詩》裡有阿里斯泰俄斯和蜜蜂的故事。</dd>
+      <dt id="w-ovid">Ovid 奧維德 <small>前 1 世紀–1 世紀，羅馬</small></dt><dd>羅馬詩人，《變形記》收集了兩百多個「變身」神話，是今天很多神話故事書的主要來源。</dd>
+      <dt id="w-hyginus">Hyginus 許癸努斯 <small>羅馬時代</small></dt><dd>一本拉丁文神話故事集的作者，把許多神話整理成短短的條目。</dd>
+      <dt id="w-pausanias">Pausanias 保薩尼亞斯 <small>2 世紀</small></dt><dd>旅行家，走遍希臘，記下各地的神廟和當地人講的傳說。</dd>
+      <dt id="w-apuleius">Apuleius 阿普列尤斯 <small>2 世紀，羅馬</small></dt><dd>羅馬作家，小說《金驢記》裡講了厄洛斯和賽姬的愛情故事。</dd>
+      <dt id="w-nonnus">Nonnus 諾努斯 <small>5 世紀</small></dt><dd>寫了一部很長的史詩，講酒神戴奧尼修斯的冒險，是最晚的古希臘神話史詩之一。</dd>
     </dl>
     <h3>關於發音</h3>
     <ul>
@@ -437,10 +460,14 @@ const story=document.getElementById("story");let stId=null,lastFocus=null,savedY
 try{showZh=localStorage.getItem("ggz")!=="0"}catch(e){}
 const order=()=>{const out=[];PARTS.forEach(p=>p.secs.forEach(([g])=>ROWS.filter(r=>r.g===g).forEach(r=>out.push(r.id))));return out};
 const CAT=order();let ORD=CAT;const setOrd=()=>{ORD=part==="order"?STORY:CAT};
-const li=(id,en,zh,gi,n)=>`<li data-i="${gi}">${TM[id]?`<button class="st-n" data-i="${gi}" aria-label="Play sentence ${n}">${n}</button>`:`<span class="st-n">${n}</span>`}<p class="st-en">${esc(en)}${one(id,gi)}</p><p class="st-zh" lang="zh-Hant">${esc(zh)}</p></li>`;
+const WRK={Homer:"homer",Homeric:"homer",Hesiod:"hesiod",Stesichorus:"stesichorus",Pindar:"pindar",Aeschylus:"aeschylus","Prometheus Bound":"aeschylus",Herodotus:"herodotus",Euripides:"euripides",Aristophanes:"aristophanes",Plato:"plato",Apollonius:"apollonius",Theocritus:"theocritus",Virgil:"virgil",Ovid:"ovid",Hyginus:"hyginus",Pausanias:"pausanias",Apuleius:"apuleius",Nonnus:"nonnus"};
+const WRX=new RegExp("\\b("+Object.keys(WRK).sort((a,b)=>b.length-a.length).join("|")+")\\b","g");
+const wr=s=>s.replace(WRX,m=>`<button type="button" class="wr" data-w="${WRK[m]}">${m}</button>`);
+const openWr=k=>{try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}const dt=document.getElementById("w-"+k);if(!dt)return;document.querySelectorAll(".wrs dt.hit").forEach(x=>x.classList.remove("hit"));dt.classList.add("hit");const b=dlg.querySelector(".dlg-b");b.scrollTop=dt.offsetTop-b.offsetTop-8};
+const li=(id,en,zh,gi,n)=>`<li data-i="${gi}">${TM[id]?`<button class="st-n" data-i="${gi}" aria-label="Play sentence ${n}">${n}</button>`:`<span class="st-n">${n}</span>`}<p class="st-en">${wr(esc(en))}${one(id,gi)}</p><p class="st-zh" lang="zh-Hant">${esc(zh)}</p></li>`;
 const extra=(id,t)=>{const b=t.s.length+1;
  if(t.m)return `<section class="st-myth"><div class="st-lab">Famous myth</div><h3 class="st-mt" data-i="${b}">${esc(t.m.t[0])}${one(id,b)}<span lang="zh-Hant">${esc(t.m.t[1])}</span></h3><ol class="st-list">${t.m.s.map(([en,zh],k)=>li(id,en,zh,b+1+k,k+1)).join("")}</ol></section>`;
- if(t.r)return `<section class="st-myth st-role"><div class="st-lab">In the myths</div><ul class="st-notes">${t.r.map(([en,zh],k)=>`<li data-i="${b+k}"><p class="st-en">${esc(en)}${one(id,b+k)}</p><p class="st-zh" lang="zh-Hant">${esc(zh)}</p></li>`).join("")}</ul></section>`;
+ if(t.r)return `<section class="st-myth st-role"><div class="st-lab">In the myths</div><ul class="st-notes">${t.r.map(([en,zh],k)=>`<li data-i="${b+k}"><p class="st-en">${wr(esc(en))}${one(id,b+k)}</p><p class="st-zh" lang="zh-Hant">${esc(zh)}</p></li>`).join("")}</ul></section>`;
  return ""};
 const drawStory=id=>{const r=ROWS.find(x=>x.id===id),t=ST[id];if(!r||!t)return;if(stId!==id)nStop();stId=id;
  setOrd();const i=ORD.indexOf(id),pv=ORD[i-1],nx=ORD[i+1];const isO=part==="order";const nm=x=>{const r=ROWS.find(y=>y.id===x);return r?r.n:""};
@@ -450,7 +477,7 @@ const drawStory=id=>{const r=ROWS.find(x=>x.id===id),t=ST[id];if(!r||!t)return;i
  <div class="st-t"><h2 id="st-name">${esc(r.n)}</h2><button class="play" data-k="en:${esc(r.id)}" aria-label="Play ${esc(r.n)} in English">${icon}</button></div>
  <div class="st-kk">[${esc(r.kk)}]</div>${r.alt?`<div class="st-alt"><button class="aplay" data-k="en:${esc(r.alt)}" aria-label="Play ${esc(r.alt)}">${icon}</button>Also spelled <b>${esc(r.alt)}</b> [${esc(r.altkk)}] · Greek spelling</div>`:""}
  <div class="st-meta"><span>Roman: ${roman(r.ro,r.n)}</span><span>Chinese: <b>${esc(r.zh)}</b></span></div></div></div>
- <div class="st-b"><div class="st-wrap ${showZh?"":"st-hide"}" id="st-body">${TM[id]?`<div class="st-listen"><button class="st-pl${seen("play")?"":" hint hint-play"}" id="st-pl" aria-label="Listen to the story">${icon}</button><div class="st-lm"><div class="st-lt">Listen to the story</div><div class="st-bar" id="st-bar"><i id="st-prog"></i></div></div><span class="st-time" id="st-time"></span><button class="st-follow" id="st-follow" type="button" hidden aria-label="Go back to the sentence being read">↕ Back to reading</button><button class="st-slow" id="st-slow" aria-pressed="${nRate<1}">Slower</button></div>`:""}<p class="st-who" data-i="0">${esc(t.w[0])}${one(id,0)}</p><p class="st-whoz" lang="zh-Hant">${esc(t.w[1])}</p>
+ <div class="st-b"><div class="st-wrap ${showZh?"":"st-hide"}" id="st-body">${TM[id]?`<div class="st-listen"><button class="st-pl${seen("play")?"":" hint hint-play"}" id="st-pl" aria-label="Listen to the story">${icon}</button><div class="st-lm"><div class="st-lt">Listen to the story</div><div class="st-bar" id="st-bar"><i id="st-prog"></i></div></div><span class="st-time" id="st-time"></span><button class="st-follow" id="st-follow" type="button" hidden aria-label="Go back to the sentence being read">↕ Back to reading</button><button class="st-slow" id="st-slow" aria-pressed="${nRate<1}">Slower</button></div>`:""}<p class="st-who" data-i="0">${wr(esc(t.w[0]))}${one(id,0)}</p><p class="st-whoz" lang="zh-Hant">${esc(t.w[1])}</p>
  <div class="st-lab">The story</div><ol class="st-list">${t.s.map(([en,zh],k)=>li(id,en,zh,k+1,k+1)).join("")}</ol>${extra(id,t)}
  <div class="st-tools"><button class="st-tg" id="st-tg" aria-pressed="${showZh}">${showZh?"Hide Chinese":"Show Chinese"}</button>
  <div class="st-src">Checked with: ${t.src?`<a href="${esc(t.src)}" target="_blank" rel="noopener">${esc(t.lab)} ↗</a>`:esc(t.lab)}<br>The myths follow the ancient writers named in the text.</div></div></div>
@@ -467,7 +494,7 @@ const closeStory=(fromPop=false)=>{if(!story.classList.contains("open"))return;s
  const b=document.querySelector(`.rs[data-s="${CSS.escape(stId||"")}"]`)||lastFocus;if(b)b.focus({preventScroll:true});
  if(!fromPop)try{if(history.state&&history.state.st)history.back();else history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
 list.addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b)openStory(b.dataset.s)});
-story.addEventListener("click",e=>{const p=e.target.closest(".play,.aplay");if(p){if(nA)nA.pause();speak(p.dataset.k,p);return}
+story.addEventListener("click",e=>{const w=e.target.closest("button.wr");if(w){openWr(w.dataset.w);return}const p=e.target.closest(".play,.aplay");if(p){if(nA)nA.pause();speak(p.dataset.k,p);return}
  if(e.target.closest("#st-follow")){endHold();follow();return}
  if(e.target.closest("#st-pl")){endHold();if(nA&&!nA.paused)nA.pause();else nPlay(null,null);return}
  const so=e.target.closest("button.st-one");if(so){endHold();const tm=TM[stId]||[],k=+so.dataset.i;nPlay(tm[k]||0,tm[k+1]!=null?tm[k+1]-0.3:null);return}
